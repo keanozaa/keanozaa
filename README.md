@@ -7,4 +7,4 @@ web dev in the dark. lua, js, python, html/css.
 ![python](https://img.shields.io/badge/-python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![html](https://img.shields.io/badge/-html-E34F26?style=flat-square&logo=html5&logoColor=white)
 
-[site](https://github.com/keanozaa/ay.ru) · [repo](https://github.com/keanozaa?tab=repositories)
+[repo](https://github.com/keanozaa?tab=repositories)
